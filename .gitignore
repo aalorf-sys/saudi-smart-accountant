@@ -1,0 +1,7 @@
+__pycache__/
+*.xlsx
+brand.json
+entries.json
+writes.json
+*.pdf
+.DS_Store
